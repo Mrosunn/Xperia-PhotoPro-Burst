@@ -1,0 +1,41 @@
+{
+  "local": [
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libc++_shared.so",
+      "payload": "cbf48c05fd429d280da9947a3e59623bc2918a4522e47335330b3fac8bc4c4e1",
+      "sha256": "cbf48c05fd429d280da9947a3e59623bc2918a4522e47335330b3fac8bc4c4e1"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libsony_homography.so",
+      "payload": "006cf2f79f54784c65ccfda1da8b3e33f29760503985fce2a1828e39ab6165e5",
+      "sha256": "006cf2f79f54784c65ccfda1da8b3e33f29760503985fce2a1828e39ab6165e5"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libsony_ec.so",
+      "payload": "e0994cf1fdbb4c1e614d7b4cb15510cb43107b60ce1756b3a54458cb56952c85",
+      "sha256": "e0994cf1fdbb4c1e614d7b4cb15510cb43107b60ce1756b3a54458cb56952c85"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libmpbase.so",
+      "payload": "a1391e697699e2a87d9d46dc91589fe64521d08b4079f6643d6ed71ba5e01144",
+      "sha256": "a1391e697699e2a87d9d46dc91589fe64521d08b4079f6643d6ed71ba5e01144"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libmro4low.so",
+      "payload": "18e02577b47e7f3d5f8ec0d0375787de7114beae4f22395c26453541feede68d",
+      "sha256": "18e02577b47e7f3d5f8ec0d0375787de7114beae4f22395c26453541feede68d"
+    }
+  ],
+  "name": "PhotoPro-Burst-0.1.36.apk",
+  "sha256": "d963184053bd4613628d13885c5bd9f0b85fc01f0abc04658ea9cb988ccbd26f"
+}
